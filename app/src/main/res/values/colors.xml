@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryYellow">#FFD600</color>
+    <color name="primaryYellowDark">#FBC02D</color>
+    <color name="backgroundWhite">#FFFFFF</color>
+    <color name="backgroundGray">#F5F5F5</color>
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#666666</color>
+    <color name="textTertiary">#999999</color>
+    <color name="bannerPurple">#F0EAFD</color>
+    <color name="bannerIconPurple">#5E35B1</color>
+    <color name="tagRedText">#D32F2F</color>
+    <color name="tagRedBackground">#FFEBEE</color>
+    <color name="greenLocation">#4CAF50</color>
+    <color name="redLocation">#F44336</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="tabSelectedBackground">#FFD600</color>
+    <color name="buttonOutline">#BDBDBD</color>
+    <color name="bottomNavSelected">#FFD600</color>
+    <color name="bottomNavUnselected">#212121</color>
+</resources>
